@@ -2,7 +2,7 @@
 
 **Course:** Real Time Systems, Savonia 2026 – Lecture 4, Lab 1
 **Board:** ESP32-S3 DevKitC-1 (simulated in Wokwi)
-**Wokwi project:** WOKWI_LINK_LAB4
+**Wokwi:** the project can be recreated by pasting the `.ino` file and `diagram.json` into a new ESP32-S3 project on [wokwi.com](https://wokwi.com/projects/new/esp32-s3).
 
 ## Objective
 
@@ -47,7 +47,7 @@ Both tasks only print "Task X is running" every 2 seconds with `vTaskDelay(pdMS_
 
 ## Testing procedure
 
-1. Open the Wokwi project and start the simulation with `TASK_STACK_SIZE 4096`.
+1. Load the sketch and circuit into a Wokwi ESP32-S3 project and start the simulation with `TASK_STACK_SIZE 4096`.
 2. Read the three heap values from the Serial Monitor.
 3. Stop the simulation, change the value to `8192`, start again and read the same three values.
 
