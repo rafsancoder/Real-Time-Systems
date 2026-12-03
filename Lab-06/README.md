@@ -2,7 +2,7 @@
 
 **Course:** Real Time Systems, Savonia 2026 – Lecture 6 assignment
 **Board:** ESP32-S3 DevKitC-1 (simulated in Wokwi)
-**Wokwi project:** WOKWI_LINK_LAB6
+**Wokwi:** the project can be recreated by pasting the `.ino` file and `diagram.json` into a new ESP32-S3 project on [wokwi.com](https://wokwi.com/projects/new/esp32-s3).
 
 ## Objective
 
