@@ -1,0 +1,120 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x370
+load:0x403c9700,len:0x900
+load:0x403cc700,len:0x2364
+entry 0x403c98ac
+
+Quiz Buzzer System - ESP32-S3 + FreeRTOS
+[    296 ms] Tasks: Input p5, Game p4, Feedback p3, Display p2, loop p1 (core 1); timer service p1 core 2147483647
+[    297 ms] Tick rate 1000 Hz, scan 1 ms, debounce 5 samples, answer window 10000 ms
+[    319 ms] Buttons: P1..P4 = players, START = new question (10 s), RESET = clear game
+[    320 ms] Console: h = help, s = statistics, o = queue overflow test
+[  31572 ms] Press P1 ignored: no question open, press START first (state READY)
+[  32141 ms] START round 1: answer window 10000 ms open
+[  34991 ms] WINNER round 1: P2 pressed at +2845 ms (decision 130 us after confirm)
+[  34991 ms] Scores: P1=0 P2=1 P3=0 P4=0
+[  37871 ms] Press P1 ignored: round already decided / too late (state WINNER)
+[  38338 ms] Press P2 ignored: round already decided / too late (state WINNER)
+[  39689 ms] START round 2: answer window 10000 ms open
+[  41338 ms] WINNER round 2: P3 pressed at +1644 ms (decision 130 us after confirm)
+[  41338 ms] Scores: P1=0 P2=1 P3=1 P4=0
+[  41437 ms] Press P1 ignored: round already decided / too late (state WINNER)
+[  44838 ms] START round 3: answer window 10000 ms open
+[  46505 ms] TIE round 3: P1+P4 confirmed in the same 1 ms scan, no point given
+[  46505 ms] Scores: P1=0 P2=1 P3=1 P4=0
+[  49421 ms] START round 4: answer window 10000 ms open
+[  50769 ms] WINNER round 4: P3 pressed at +1343 ms (decision 130 us after confirm)
+[  50769 ms] Scores: P1=0 P2=1 P3=2 P4=0
+[  50770 ms] Press P2 ignored: round already decided / too late (state WINNER)
+[  51438 ms] Press P4 ignored: round already decided / too late (state WINNER)
+[  51520 ms] Press P4 ignored: round already decided / too late (state WINNER)
+[  51604 ms] Press P4 ignored: round already decided / too late (state WINNER)
+[  51702 ms] Press P4 ignored: round already decided / too late (state WINNER)
+[  51786 ms] Press P4 ignored: round already decided / too late (state WINNER)
+[  52369 ms] START round 5: answer window 10000 ms open
+[  54521 ms] START ignored: round 5 is running
+[  62380 ms] TIMEOUT round 5: no response in 10000 ms (timer measured 9999.399 ms)
+[  66336 ms] START round 6: answer window 10000 ms open
+[  68986 ms] RESET (round aborted): scores cleared, waiting for START
+[  69735 ms] Press P1 ignored: no question open, press START first (state READY)
+[  70667 ms] OVERFLOW TEST: burst 40 -> accepted 16, rejected (queue full) 24, queue now 0
+[  72836 ms] START round 1: answer window 10000 ms open
+[  73819 ms] WINNER round 1: P1 pressed at +978 ms (decision 130 us after confirm)
+[  73819 ms] Scores: P1=1 P2=0 P3=0 P4=0
+[  74654 ms] START round 2: answer window 10000 ms open
+[  75569 ms] WINNER round 2: P2 pressed at +910 ms (decision 130 us after confirm)
+[  75569 ms] Scores: P1=1 P2=1 P3=0 P4=0
+[  76404 ms] START round 3: answer window 10000 ms open
+[  77155 ms] WINNER round 3: P1 pressed at +746 ms (decision 130 us after confirm)
+[  77155 ms] Scores: P1=2 P2=1 P3=0 P4=0
+[  78003 ms] START round 4: answer window 10000 ms open
+[  79337 ms] WINNER round 4: P2 pressed at +1329 ms (decision 130 us after confirm)
+[  79337 ms] Scores: P1=2 P2=2 P3=0 P4=0
+[  80187 ms] START round 5: answer window 10000 ms open
+[  80952 ms] WINNER round 5: P3 pressed at +760 ms (decision 130 us after confirm)
+[  80952 ms] Scores: P1=2 P2=2 P3=1 P4=0
+[  81768 ms] START round 6: answer window 10000 ms open
+[  82237 ms] WINNER round 6: P1 pressed at +464 ms (decision 130 us after confirm)
+[  82237 ms] Scores: P1=3 P2=2 P3=1 P4=0
+[  83070 ms] START round 7: answer window 10000 ms open
+[  83820 ms] WINNER round 7: P4 pressed at +745 ms (decision 130 us after confirm)
+[  83820 ms] Scores: P1=3 P2=2 P3=1 P4=1
+[  84652 ms] START round 8: answer window 10000 ms open
+[  85271 ms] WINNER round 8: P4 pressed at +614 ms (decision 130 us after confirm)
+[  85271 ms] Scores: P1=3 P2=2 P3=1 P4=2
+[  86104 ms] START round 9: answer window 10000 ms open
+[  87469 ms] WINNER round 9: P4 pressed at +1360 ms (decision 130 us after confirm)
+[  87469 ms] Scores: P1=3 P2=2 P3=1 P4=3
+[  88304 ms] START round 10: answer window 10000 ms open
+[  88935 ms] WINNER round 10: P3 pressed at +626 ms (decision 130 us after confirm)
+[  88935 ms] Scores: P1=3 P2=2 P3=2 P4=3
+[  89773 ms] START round 11: answer window 10000 ms open
+[  90719 ms] WINNER round 11: P1 pressed at +941 ms (decision 130 us after confirm)
+[  90719 ms] Scores: P1=4 P2=2 P3=2 P4=3
+[  91537 ms] START round 12: answer window 10000 ms open
+[  92937 ms] WINNER round 12: P4 pressed at +1395 ms (decision 130 us after confirm)
+[  92937 ms] Scores: P1=4 P2=2 P3=2 P4=4
+[  93771 ms] START round 13: answer window 10000 ms open
+[  94737 ms] WINNER round 13: P2 pressed at +961 ms (decision 130 us after confirm)
+[  94737 ms] Scores: P1=4 P2=3 P3=2 P4=4
+[  95569 ms] START round 14: answer window 10000 ms open
+[  96521 ms] WINNER round 14: P3 pressed at +947 ms (decision 130 us after confirm)
+[  96521 ms] Scores: P1=4 P2=3 P3=3 P4=4
+[  97352 ms] START round 15: answer window 10000 ms open
+[  98369 ms] WINNER round 15: P2 pressed at +1012 ms (decision 147 us after confirm)
+[  98369 ms] Scores: P1=4 P2=4 P3=3 P4=4
+[  99186 ms] START round 16: answer window 10000 ms open
+[ 100052 ms] WINNER round 16: P2 pressed at +861 ms (decision 130 us after confirm)
+[ 100052 ms] Scores: P1=4 P2=5 P3=3 P4=4
+[ 100887 ms] START round 17: answer window 10000 ms open
+[ 101787 ms] WINNER round 17: P3 pressed at +895 ms (decision 130 us after confirm)
+[ 101787 ms] Scores: P1=4 P2=5 P3=4 P4=4
+[ 102618 ms] START round 18: answer window 10000 ms open
+[ 104120 ms] WINNER round 18: P1 pressed at +1497 ms (decision 130 us after confirm)
+[ 104120 ms] Scores: P1=5 P2=5 P3=4 P4=4
+[ 104953 ms] START round 19: answer window 10000 ms open
+[ 105885 ms] WINNER round 19: P4 pressed at +927 ms (decision 130 us after confirm)
+[ 105885 ms] Scores: P1=5 P2=5 P3=4 P4=5
+[ 106718 ms] START round 20: answer window 10000 ms open
+[ 107536 ms] WINNER round 20: P4 pressed at +813 ms (decision 130 us after confirm)
+[ 107536 ms] Scores: P1=5 P2=5 P3=4 P4=6
+[ 110548 ms] ---- statistics (measured in this run) ----
+[ 110548 ms]   rounds 20, scores P1=5 P2=5 P3=4 P4=6, state WINNER
+[ 110549 ms]   InputTask: 110253 scans, max period 1521 us, exec avg 60 us max 96 us (CPU ~6.00 %)
+[ 110561 ms]   gameQueue: max used 16/16, input drops 0, timer drops 0, events 102, ignored presses 11
+[ 110573 ms]   feedbackQueue drops 0, log mutex timeouts 0
+[ 110573 ms]   latency confirm->decision last 130 us max 147 us
+[ 110585 ms]   latency press->decision   last 4130 us max 4244 us (includes 5 ms debounce)
+[ 110586 ms]   latency press->LED        last 5346 us max 5776 us
+[ 110598 ms]   latency press->OLED done  last 49877 us max 75119 us, OLED frame last 44395 us max 44956 us (74 frames)
+[ 110610 ms]   timeout timer: 1 timeouts, min 9999399 us, max 9999399 us (nominal 10000000 us)
+[ 110612 ms]   stack Input      min free  2176 bytes
+[ 110625 ms]   stack Game       min free  2004 bytes
+[ 110626 ms]   stack Feedback   min free  2004 bytes
+[ 110628 ms]   stack Display    min free  2236 bytes
+[ 110632 ms]   stack loop       min free  6076 bytes
+[ 110644 ms]   free heap 323332 bytes (min ever 323332)
