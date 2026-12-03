@@ -21,12 +21,12 @@ Real-Time-Systems/
 ```
 
 Each lab folder has its own README with the objective, circuit, implementation, test results,
-screenshots, Wokwi link and answers to the assignment questions.
+screenshots and answers to the assignment questions.
 
 ## How to run a lab
 
-**In Wokwi:** open the Wokwi link in the lab's README and press the green *Start* button.
-To build your own copy, create a new ESP32-S3 project on wokwi.com, paste the `.ino` file
+**In Wokwi:** no account is needed.
+Create a new ESP32-S3 project on wokwi.com, paste the `.ino` file
 into `sketch.ino` and the contents of `diagram.json` into `diagram.json`.
 
 **On real hardware:** open the `.ino` file in Arduino IDE 2.x, select the *ESP32S3 Dev Module*
