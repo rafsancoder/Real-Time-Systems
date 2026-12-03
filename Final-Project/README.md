@@ -103,16 +103,20 @@ Buttons: GPIO → button → GND, internal pull-up, pressed = LOW.
 
 ## 8. Simulation (Wokwi)
 
-The circuit and code are in [`wokwi/`](wokwi/). To run it:
+**Wokwi project (public):** <https://wokwi.com/projects/482421439578728449>
+Open the link and press the green start button; no account is needed. The saved `sketch.ino` and
+`diagram.json` are identical to the files in [`wokwi/`](wokwi/) (checked by SHA-256 after saving).
+Wokwi rewrote `libraries.txt` with its own header lines; the libraries are the same.
+
+The circuit and code are also in [`wokwi/`](wokwi/). To recreate the project yourself:
 
 1. Open a new ESP32-S3 project on [wokwi.com](https://wokwi.com/projects/new/esp32-s3).
 2. Replace `sketch.ino` and `diagram.json` with the files from `wokwi/`.
 3. In the Library Manager add **Adafruit SSD1306** and **Adafruit GFX Library**.
 4. Start the simulation. Hold each button for about ¼ s (very short clicks are filtered by the debouncer).
 
-Wokwi project link: *not published* – on the free Wokwi plan a saved project can only be public,
-and the repository is private, so the project was not published without the owner's decision.
-The files above recreate it exactly.
+Note: the Wokwi project is public (the free plan has no unlisted option), so its code can be seen
+by anyone with the link, even though this repository is private. It contains no credentials.
 
 ## 9. Architecture
 
