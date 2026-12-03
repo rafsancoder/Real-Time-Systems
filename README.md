@@ -13,6 +13,15 @@ tested in the [Wokwi](https://wokwi.com) simulator on the ESP32-S3 DevKitC-1 boa
 | Lab 8 | Timed Study Session | Software timers (one-shot + auto-reload), task notifications, SSD1306 OLED | [Lab-08-Timed-Study-Session](Lab-08-Timed-Study-Session/) |
 | Lab 9 | Timer Events in a Queue | Hardware timer ISR, `xQueueSendFromISR`, queue overflow and lost events | [Lab-09-Timer-Events-Queue](Lab-09-Timer-Events-Queue/) |
 
+## Final project
+
+| Project | Topic | Main FreeRTOS concepts | Folder |
+|---|---|---|---|
+| **Quiz Buzzer System** (approved idea #10) | 4-team quiz buzzer: first press wins, tie rule, 10 s timeout, scores, OLED, LEDs, buzzer | 4 tasks with priorities 5/4/3/2, 3 queues (one a mailbox), software timers, mutex, `vTaskDelayUntil` | [Final-Project](Final-Project/) |
+
+The final project folder contains the report (README), source code, Wokwi circuit, test log,
+screenshots, diagrams, documentation and the presentation (PPTX + PDF).
+
 ## Repository structure
 
 ```
@@ -23,7 +32,8 @@ Real-Time-Systems/
 ├── Lab-06/   esp32-freertos-06-challenge-task-parameters.ino, diagram.json, README.md, screenshots/
 ├── Lab-07-Semaphore-Buffer/     sketch.ino, diagram.json, README.md, serial logs, screenshots/
 ├── Lab-08-Timed-Study-Session/  sketch.ino, diagram.json, libraries.txt, README.md, serial log, screenshots/
-└── Lab-09-Timer-Events-Queue/   sketch.ino, diagram.json, README.md, serial logs, prediction, screenshots/
+├── Lab-09-Timer-Events-Queue/   sketch.ino, diagram.json, README.md, serial logs, prediction, screenshots/
+└── Final-Project/               README.md (report), firmware/, wokwi/, docs/, diagrams/, screenshots/, presentation/
 ```
 
 Each lab folder has its own README with the objective, circuit, implementation, test results,
