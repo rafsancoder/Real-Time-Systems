@@ -4,8 +4,9 @@ Target length: about 5 minutes of demo + questions.
 
 ## Before the class
 
-1. Open the Wokwi project with the files from `wokwi/` (new ESP32-S3 project → paste
-   `sketch.ino` and `diagram.json`, add the libraries `Adafruit SSD1306` and `Adafruit GFX Library`).
+1. Open the public Wokwi project: <https://wokwi.com/projects/482421439578728449>
+   (backup: new ESP32-S3 project → paste `sketch.ino` and `diagram.json` from `wokwi/`, add the
+   libraries `Adafruit SSD1306` and `Adafruit GFX Library`).
 2. Start the simulation once, so it is compiled. Check the speed shows ≈ 100 % and that no
    other Wokwi tab is running (a second simulation slowed Wokwi to 3 % during the labs).
 3. Open the Serial Monitor panel and make it large enough to read the log.
